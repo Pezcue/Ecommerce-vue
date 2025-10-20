@@ -1,0 +1,24 @@
+<template>
+  <section class="py-12 scroll-mt-20 bg-gray-50" id="products">
+    <main class="container mx-auto px-4">
+        <header class="flex justify-between item-center mb-8">
+            <h2 class="md:text-3xl text-2xl font-bold text-amber-900">Featured Products</h2>
+            <nav class="flex space-x-4" aria-label="Product carousel controls">
+                <button class="p-2 rounded-full bg-white shadow-md hover:bg-pink-100 
+                text-pink-600 transition-colors" aria-label="Previous slide">
+                <Icon icon="line-md:arrow-small-left" width="24" height="24"></Icon>
+                </button>
+                <button class="p-2 rounded-full bg-white shadow-md hover:bg-pink-100 
+                text-pink-600 transition-colors" aria-label="Previous slide">
+                <Icon icon="line-md:arrow-small-right" width="24" height="24"></Icon>
+                </button>
+            </nav>
+        </header>
+    </main>
+
+  </section>
+</template>
+<script setup>
+import { Icon } from '@iconify/vue';
+
+</script>
